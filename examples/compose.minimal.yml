@@ -160,4 +160,4 @@ services:
 #
 #   SEARXNG_URL=http://localhost:8081 \
 #     CACHE_URL= RERANKER_URL= \
-#     npx @tadmstr/searxng-mcp
+#     node build/src/index.js        # after `pnpm install && pnpm build`

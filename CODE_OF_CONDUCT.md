@@ -37,7 +37,7 @@ This Code of Conduct applies within all community spaces, and also applies when 
 
 ## Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the community leaders responsible for enforcement by contacting [@TadMSTR](https://github.com/TadMSTR) on GitHub, or by opening a [private report](https://github.com/TadMSTR/searxng-mcp/security/advisories/new). All complaints will be reviewed and investigated promptly and fairly.
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the community leaders responsible for enforcement by contacting [@blakemartz](https://github.com/blakemartz) on GitHub, or by opening a [private report](https://github.com/blakemartz/private-search-4-agents/security/advisories/new). All complaints will be reviewed and investigated promptly and fairly.
 
 All community leaders are obligated to respect the privacy and security of the reporter of any incident.
 

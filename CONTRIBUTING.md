@@ -1,4 +1,4 @@
-# Contributing to searxng-mcp
+# Contributing to private-search-4-agents
 
 ## What to work on
 
@@ -8,9 +8,9 @@ lives somewhere else. The work is happening — see `CHANGELOG.md`, which is mai
 release and is the honest record of what has changed.
 
 - **Proposing work, asking a question, or floating an idea** →
-  [Discussions](https://github.com/TadMSTR/searxng-mcp/discussions). This is the right door
+  [Discussions](https://github.com/blakemartz/private-search-4-agents/discussions). This is the right door
   for anything open-ended, and for "would you accept a PR that does X" before you write it.
-- **Bug reports** → [Issues](https://github.com/TadMSTR/searxng-mcp/issues). Those still
+- **Bug reports** → [Issues](https://github.com/blakemartz/private-search-4-agents/issues). Those still
   belong here, and there are templates for them.
 - **Security vulnerabilities** → **not** a public issue. See [SECURITY.md](SECURITY.md) for the
   private disclosure channels.
@@ -31,8 +31,8 @@ audited dependency tree CI tests against. An `npm install` resolves a different 
 ## Setup
 
 ```bash
-git clone https://github.com/TadMSTR/searxng-mcp.git
-cd searxng-mcp
+git clone https://github.com/blakemartz/private-search-4-agents.git
+cd private-search-4-agents
 pnpm install --frozen-lockfile
 pnpm build
 ```
@@ -170,7 +170,7 @@ the wrong behaviour looked like is not useful to anyone trying to work out wheth
    for the last one, state what you actually ran and what it reported.
 5. CI runs automatically. Merge requires CI green.
 
-Every PR is reviewed by [@TadMSTR](https://github.com/TadMSTR) (see `.github/CODEOWNERS`). This
+Every PR is reviewed by [@blakemartz](https://github.com/blakemartz) (see `.github/CODEOWNERS`). This
 is a personal project maintained by one person, so review is best-effort on timing.
 
 ## Code of Conduct

@@ -6,8 +6,8 @@
 
 To report a vulnerability, use one of these channels:
 
-- **GitHub private disclosure:** Use the [Security tab](https://github.com/TadMSTR/searxng-mcp/security/advisories/new) to submit a private advisory.
-- **Email:** Send a description to `security.i9v75@8alias.com` with the subject line `[searxng-mcp] Security Report`.
+- **GitHub private disclosure:** Use the [Security tab](https://github.com/blakemartz/private-search-4-agents/security/advisories/new) to submit a private advisory.
+- **Email:** Send a description to `security.i9v75@8alias.com` with the subject line `[private-search-4-agents] Security Report`.
 
 Include as much detail as possible: the affected component, steps to reproduce, and potential impact.
 
@@ -18,7 +18,7 @@ Include as much detail as possible: the affected component, steps to reproduce, 
 - SSRF via the `SEARXNG_URL` configuration
 - Injection in search queries or engine filter parameters passed to SearXNG
 - Information disclosure through search results or cached response content
-- Dependency vulnerabilities with a plausible exploitation path in searxng-mcp's usage
+- Dependency vulnerabilities with a plausible exploitation path in this project's usage
 
 **Out of scope:**
 
