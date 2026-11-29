@@ -25,9 +25,21 @@ updates:
     # Dev dependencies get batched into one PR. There are a lot of them
     # (vitest, biome, typescript, @types/*) and they update often; one PR per
     # bump would drown the runtime-dependency PRs that actually need reading.
+    #
+    # OpenTelemetry moves in lockstep: sdk-node pins exact versions of core,
+    # resources and sdk-metrics, so bumping one @opentelemetry/* package alone
+    # installs a second copy of those internals beside sdk-node's. They arrived
+    # split as #11 and #13 and could only be taken correctly as one hand bump.
+    # Same reasoning as the github-actions groups below, including the second
+    # entry for the security channel.
     groups:
       dev-dependencies:
         dependency-type: "development"
+      opentelemetry:
+        patterns: ["@opentelemetry/*"]
+      opentelemetry-security:
+        applies-to: security-updates
+        patterns: ["@opentelemetry/*"]
     ignore:
       - dependency-name: "*"
         update-types: ["version-update:semver-major"]
