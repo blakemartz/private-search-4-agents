@@ -23,8 +23,6 @@ name: searxng-mcp-reranker
 services:
   reranker:
     build: .
-    # Or skip the build entirely:
-    # image: ghcr.io/tadmstr/searxng-mcp-reranker:latest
     # No `container_name:` — deliberately. A fixed name is global to the host,
     # so it collides with any other `reranker` container and makes `up` fail
     # with a conflict whose suggested remedy is `docker rm -f reranker`. That

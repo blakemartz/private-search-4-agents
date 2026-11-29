@@ -4,10 +4,6 @@ Private web search for AI agents, over MCP. Queries go to your own [SearXNG](htt
 results are reranked by a local model; pages are fetched and extracted locally (fast paths, Crawl4AI,
 then an in-process raw fetch) into markdown, PDFs included. No third-party search or scraping API sees what your agents look up.
 
-Forked from [TadMSTR/searxng-mcp](https://github.com/TadMSTR/searxng-mcp) (MIT) at v3.30.1 and maintained
-separately: Firecrawl is gone, and the tool surface is tuned for agent consumption — few tools, small
-schemas, bounded and pageable output.
-
 ## Quick Start
 
 **A running [SearXNG](https://github.com/searxng/searxng) instance is the only requirement.**
@@ -73,14 +69,12 @@ Moving up a rung is `docker compose -f compose.<next>.yml up -d` — all four sh
 project name, so compose reconciles in place rather than starting a second copy of what you
 already had.
 
-**As a container** — this fork publishes no image; build the `Dockerfile`
-(`docker build -t private-search-4-agents .`). The `ghcr.io/tadmstr/*` images referenced by
-upstream docs and the compose examples are upstream's and carry the old tool surface — see
-[Deployment](docs/deployment.md#container-image-upstream).
+**As a container** — no image is published; build the `Dockerfile`
+(`docker build -t private-search-4-agents .`) — see [Deployment](docs/deployment.md#container-image).
 
-The reranker ships in this repo — `cd docker/reranker && docker compose up`, or pull `ghcr.io/tadmstr/searxng-mcp-reranker`. It is CPU-only, needs no API key, and has the model baked in so there is no cold start. See [`docker/reranker/README.md`](docker/reranker/README.md).
+The reranker ships in this repo — `cd docker/reranker && docker compose up`. It is CPU-only, needs no API key, and has the model baked in so there is no cold start. See [`docker/reranker/README.md`](docker/reranker/README.md).
 
-The adblock proxy is also published as an image, `ghcr.io/tadmstr/searxng-mcp-adblock-proxy` —
+The adblock proxy ships in this repo too (`docker/adblock-proxy/`) —
 ad/tracker filtering for tier 3 (raw fetch). It is an **open forward proxy with no authentication**, so
 loopback or a private network only — see [`docker/adblock-proxy/README.md`](docker/adblock-proxy/README.md)
 for placement. Its filter lists are fetched at runtime from `ADBLOCK_FILTERS_URL` (defaulted to
@@ -259,4 +253,5 @@ Use a **scratch database index** — the suite writes and deletes `domain:*` key
 
 ## License
 
-MIT
+MIT. Originally forked from [TadMSTR/searxng-mcp](https://github.com/TadMSTR/searxng-mcp) at v3.30.1;
+the original copyright notice is kept in [`LICENSE`](LICENSE).

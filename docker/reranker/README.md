@@ -14,10 +14,11 @@ docs pointed at a compose file in another repository whose `build: .` had no
 docker compose up          # from this directory
 ```
 
-Or pull the published image instead of building:
+Or build and run it without compose:
 
 ```bash
-docker run -d -p 127.0.0.1:8787:8787 ghcr.io/tadmstr/searxng-mcp-reranker:latest
+docker build -t searxng-mcp-reranker .
+docker run -d -p 127.0.0.1:8787:8787 searxng-mcp-reranker
 ```
 
 Then point searxng-mcp at it:

@@ -2,9 +2,10 @@
 
 # Install and deployment
 
-This fork is not published to npm or a container registry (`package.json` is `"private": true`).
-Build it from source, or build the `Dockerfile`. Upstream's `@tadmstr/searxng-mcp` package and
-`ghcr.io/tadmstr/*` images are a different project now (seven tools, Firecrawl).
+This project is not published to npm or a container registry (`package.json` is `"private": true`).
+Build it from source, or build the `Dockerfile`. The `@tadmstr/searxng-mcp` package and
+`ghcr.io/tadmstr/*` images belong to the project this was forked from, and are a different
+tool surface now (seven tools, Firecrawl).
 
 ## From source
 
